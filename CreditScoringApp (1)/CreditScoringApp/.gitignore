@@ -1,0 +1,36 @@
+# --- Byte-compiled / cache files ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- Virtual environments ---
+venv/
+env/
+.venv/
+ENV/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- IDE ---
+.vscode/
+.idea/
+
+# --- Logs ---
+*.log
+
+# --- Environment variables ---
+.env
+
+# --- Distribution / packaging ---
+build/
+dist/
+*.egg-info/
